@@ -29,10 +29,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d8c97c2058` | Paljon kiitoksia! | PAHL-yon KEE-tok-si-ah! | thank you very much |  |
 | `8aaa7baed2` | Ole hyvä! | O-leh HEW-va! | you're welcome; here you are |  |
 | `4048a74262` | Mikä sinun nimesi on? | MI-ka SI-nun NI-meh-si on? | what's your name? |  |
-| `d0f4019c06` | Minun nimeni on Aino. | MI-nun NI-meh-ni on AI-no. | my name is {Mikko/Aino} |  |
-| `e0e483237b` | nimi | NI-mi | example in the note for: my name is {Mikko/Aino} |  |
-| `ef3019c311` | nimeni | NI-meh-ni | example in the note for: my name is {Mikko/Aino} |  |
-| `7ed4ef5afb` | nimesi | NI-meh-si | example in the note for: my name is {Mikko/Aino} |  |
+| `d0f4019c06` | Minun nimeni on Aino. | MI-nun NI-meh-ni on AI-no. | my name is Aino |  |
+| `e0e483237b` | nimi | NI-mi | example in the note for: my name is Aino |  |
+| `ef3019c311` | nimeni | NI-meh-ni | example in the note for: my name is Aino |  |
+| `7ed4ef5afb` | nimesi | NI-meh-si | example in the note for: my name is Aino |  |
 | `024fc4548d` | Hauska tutustua! | HOWS-kah TU-tus-tu-ah! | nice to meet you |  |
 | `f0c951fc76` | Näkemiin! | NA-keh-meen! | goodbye |  |
 | `87a95422b8` | Moikka! | MOYK-kah! | bye (casual) |  |
@@ -40,7 +40,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d1a4719e0c` | Moi! Mitä kuuluu? | moy! MI-ta KOO-loo? | conversation: Hi! How are you? |  |
 | `c263709ecc` | Kiitos, hyvää. Entä sinulle? | KEE-tos, HEW-vaa. EN-ta SI-nul-leh? | conversation: I'm fine, thanks. And you? |  |
 | `8f63147248` | Hyvää, kiitos! Mikä sinun nimesi on? | HEW-vaa, KEE-tos! MI-ka SI-nun NI-meh-si on? | conversation: Fine, thanks! What's your name? |  |
-| `8823f9522b` | Minun nimeni on Aino. Entä sinun? | MI-nun NI-meh-ni on AI-no. EN-ta SI-nun? | conversation: My name is {Mikko/Aino}. And yours? |  |
+| `8823f9522b` | Minun nimeni on Aino. Entä sinun? | MI-nun NI-meh-ni on AI-no. EN-ta SI-nun? | conversation: My name is Aino. And yours? |  |
 | `5f22154264` | Minun nimeni on Kim. Hauska tutustua! | MI-nun NI-meh-ni on kim. HOWS-kah TU-tus-tu-ah! | conversation: My name is Kim. Nice to meet you! |  |
 
 ## Unit 2 · Getting by
@@ -365,7 +365,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `269738a879` | Onko täällä sauna? | ON-ko TAAL-la SOW-nah? | is there a sauna here? |  |
 | `4052d84068` | Hyvää iltaa. Minulla on varaus. | HEW-vaa IL-taah. MI-nul-lah on VAH-rah-us. | conversation: Good evening. I have a reservation. |  |
 | `3a5f3192cd` | Millä nimellä? | MIL-la NI-mel-la? | conversation: What's the name? |  |
-| `3222c8cc4f` | Aino. Huone kahdeksi yöksi. | AI-no. HWO-neh KAHH-dek-si WEUK-si. | conversation: {Mikko/Aino}. A room for two nights. |  |
+| `3222c8cc4f` | Aino. Huone kahdeksi yöksi. | AI-no. HWO-neh KAHH-dek-si WEUK-si. | conversation: Aino. A room for two nights. |  |
 | `aa89c106a5` | Tässä on avain. Huone kaksitoista. | TAS-sa on AH-vain. HWO-neh KAHK-si-toys-tah. | conversation: Here is the key. Room twelve. |  |
 | `cb01c8e145` | Kyllä. Se alkaa kello seitsemän. | KEWL-la. seh AHL-kaah KEL-lo SAYT-seh-man. | conversation: Yes. It starts at seven. |  |
 | `089f5ff1cd` | Entä mikä on wifin salasana? | EN-ta MI-ka on VI-fin SAH-lah-sah-nah? | conversation: And what's the wifi password? |  |
@@ -598,7 +598,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Finnish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `61d9f15c98` | Hei, täällä Aino. | hay, TAAL-la AI-no. | hello, this is {Mikko/Aino} |  |
+| `61d9f15c98` | Hei, täällä Aino. | hay, TAAL-la AI-no. | hello, this is Aino |  |
 | `a30177b2ca` | Kenen kanssa puhun? | KEH-nen KAHNS-sah PU-hun? | who am I speaking to? |  |
 | `66d6156a39` | Onko Kim paikalla? | ON-ko kim PAI-kahl-lah? | is Kim there? |  |
 | `18697a63aa` | Hetkinen. | HET-ki-nen. | one moment |  |
