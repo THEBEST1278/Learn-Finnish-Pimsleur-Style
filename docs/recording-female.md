@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 731 recorded so far.
+For a woman: these are the forms a woman says. 0 of 764 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -916,3 +916,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `eed9733148` | Minä tulen kotiin. | MI-na TU-len KO-teen. | example for p, t, k: I'm coming home. |  |
 | `f3b97d4852` | anteeksi | AHN-tehhk-si | name of 1 – 2 – 3 (letter) |  |
 | `94d1e59153` | Anteeksi, en ymmärrä. | AHN-tehhk-si, en EWM-mar-ra. | example for 1 – 2 – 3: Sorry, I don't understand. |  |
+
+## Short texts
+
+| File name | Finnish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ede53e1fe0` | auki | OW-ki | Signs in town: Open |  |
+| `f9cdd8c7d9` | tänään kiinni | TA-naan KEEN-ni | Signs in town: Closed today |  |
+| `c19d0cb9b9` | uloskäynti | U-los-ka-ewn-ti | Signs in town: Exit |  |
+| `69dc11ceef` | vessa | VES-sah | Signs in town: Toilet |  |
+| `f2fe1a24de` | apteekki | AHP-tehhk-ki | Signs in town: Pharmacy |  |
+| `51a8953773` | hei! minun nimeni on Aino. | hay! MI-nun NI-meh-ni on AI-no. | Aino introduces herself: Hello! My name is Aino. |  |
+| `a0c096edee` | asun Helsingissä. | AH-sun HEL-sing-is-sa. | Aino introduces herself: I live in Helsinki. |  |
+| `4b1d9621f5` | olen kolmekymmentä vuotta vanha, ja olen opettaja. | O-len KOL-meh-kewm-men-ta VWOT-tah VAHN-hah, yah O-len O-pet-tah-yah. | Aino introduces herself: I'm thirty, and I'm a teacher. |  |
+| `1bd3f404c9` | olen naimisissa, ja minulla on kaksi lasta. | O-len NAI-mi-sis-sah, yah MI-nul-lah on KAHK-si LAHS-tah. | Aino introduces herself: I'm married and I have two children. |  |
+| `a41e4335e7` | pidän musiikista. | PI-dan MU-see-kis-tah. | Aino introduces herself: I like music. |  |
+| `ef06c13b9b` | mene torille, ole kiltti. | MEH-neh TO-ril-leh, O-leh KILT-ti. | A shopping list: Please go to the market. |  |
+| `28777972d5` | tarvitsemme leipää, maitoa ja munia. | TAHR-vit-sem-meh LAY-paa, MAI-to-ah yah MU-ni-ah. | A shopping list: We need bread, milk and eggs. |  |
+| `0d872713ae` | ja kilo tomaatteja. | yah KI-lo TO-maaht-teh-yah. | A shopping list: And a kilo of tomatoes. |  |
+| `d6ca44b040` | älä osta kalaa: se on liian kallista. | A-la OS-tah KAH-laah: seh on LEE-ahn KAHL-lis-tah. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `246246bbf3` | kiitos! nähdään illalla. | KEE-tos! NAH-daan IL-lahl-lah. | A shopping list: Thank you! See you this evening. |  |
+| `a85b083c47` | moi! olen nyt Turussa. | moy! O-len newt TU-rus-sah. | A message from Turku: Hi! I'm in Turku now. |  |
+| `129052efdc` | olen täällä ensimmäistä kertaa, ja täällä on kaunista. | O-len TAAL-la EN-sim-maeys-ta KER-taah, yah TAAL-la on KOW-nis-tah. | A message from Turku: This is my first time here, and it's very beautiful. |  |
+| `ecec94dd6b` | eilen kävin museossa. | AY-len KA-vin MU-seh-os-sah. | A message from Turku: Yesterday I went to the museum. |  |
+| `ff2ccbeec2` | ruoka on hyvää, ja se on halpaa. | RWO-kah on HEW-vaa, yah seh on HAHL-paah. | A message from Turku: The food is very good, and it's cheap. |  |
+| `6ccc8333c2` | huomenna sataa, joten olen hotellissa. | HWO-men-nah SAH-taah, YO-ten O-len HO-tel-lis-sah. | A message from Turku: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `2109f5e5a1` | minulla on ikävä sinua! | MI-nul-lah on I-ka-va SI-nu-ah! | A message from Turku: I miss you! |  |
+| `61f134e3df` | hei, kulta! mitä kuuluu tänään? | hay, KUL-tah! MI-ta KOO-loo TA-naan? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `d5daaa4edf` | äitisi sanoo, että sinulla on kuumetta. | AEY-ti-si SAH-naw, ET-ta SI-nul-lah on KOO-met-tah. | A message from Grandma: Your mum says you have a fever. |  |
+| `1024c0dc8d` | juo teetä ja nuku paljon. | ywo TEHH-ta yah NU-ku PAHL-yon. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `4cf85a896c` | älä mene huomenna töihin. | A-la MEH-neh HWO-men-nah TEUY-hin. | A message from Grandma: Don't go to work tomorrow. |  |
+| `eb551052e5` | rukoilen puolestasi. | RU-koy-len PWO-les-tah-si. | A message from Grandma: I'm praying for you. |  |
+| `a572e6a5ac` | pikaista paranemista! Jumalan siunausta! | PI-kais-tah PAH-rah-neh-mis-tah! YU-mah-lahn SYOO-nah-us-tah! | A message from Grandma: Get well soon. God bless you! |  |
+| `1041a350b3` | yhtenä päivänä Anna meni torille. | EWH-teh-na PAEY-va-na AHN-nah MEH-ni TO-ril-leh. | The lost wallet: One day Anna went to the market. |  |
+| `606f9e6727` | yhtäkkiä hän sanoi: "missä on lompakkoni?" | EWH-tak-ki-a han SAH-noy: "MIS-sa on LOM-pahk-ko-ni?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `74d51dcecd` | hän oli huolissaan. | han O-li HWO-lis-saahn. | The lost wallet: She was very worried. |  |
+| `dc10abd993` | yksi mies sanoi: "onko tämä sinun lompakkosi?" | EWK-si myes SAH-noy: "ON-ko TA-ma SI-nun LOM-pahk-ko-si?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `67fb633fed` | "on! kiitos!" sanoi Anna. | "on! KEE-tos!" SAH-noy AHN-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `ee97aac4e7` | lopulta hän oli iloinen. "Jumalan kiitos!" | LO-pul-tah han O-li I-loy-nen. "YU-mah-lahn KEE-tos!" | The lost wallet: In the end she was happy. “Thank God!” |  |

@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 731 recorded so far.
+For a man: these are the forms a man says. 0 of 747 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -916,3 +916,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `eed9733148` | Minä tulen kotiin. | MI-na TU-len KO-teen. | example for p, t, k: I'm coming home. |  |
 | `f3b97d4852` | anteeksi | AHN-tehhk-si | name of 1 – 2 – 3 (letter) |  |
 | `94d1e59153` | Anteeksi, en ymmärrä. | AHN-tehhk-si, en EWM-mar-ra. | example for 1 – 2 – 3: Sorry, I don't understand. |  |
+
+## Short texts
+
+| File name | Finnish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `ede53e1fe0` | auki | OW-ki | Signs in town: Open |  |
+| `f9cdd8c7d9` | tänään kiinni | TA-naan KEEN-ni | Signs in town: Closed today |  |
+| `c19d0cb9b9` | uloskäynti | U-los-ka-ewn-ti | Signs in town: Exit |  |
+| `69dc11ceef` | vessa | VES-sah | Signs in town: Toilet |  |
+| `f2fe1a24de` | apteekki | AHP-tehhk-ki | Signs in town: Pharmacy |  |
+| `71cd89eab0` | moi! anteeksi, olen myöhässä. | moy! AHN-tehhk-si, O-len MWEU-has-sa. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `4f7cd49c50` | sataa paljon. | SAH-taah PAHL-yon. | A friend who's late: It's raining a lot. |  |
+| `3156d85d39` | olen bussissa. | O-len BUS-sis-sah. | A friend who's late: I'm on the bus. |  |
+| `6ba4e43927` | tulen kahvilaan kymmenessä minuutissa. | TU-len KAHH-vi-laahn KEWM-meh-nes-sa MI-noo-tis-sah. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `e5a200cc04` | minulla on kova nälkä! nähdään! | MI-nul-lah on KO-vah NAL-ka! NAH-daan! | A friend who's late: I'm very hungry! See you soon! |  |
+| `1041a350b3` | yhtenä päivänä Anna meni torille. | EWH-teh-na PAEY-va-na AHN-nah MEH-ni TO-ril-leh. | The lost wallet: One day Anna went to the market. |  |
+| `606f9e6727` | yhtäkkiä hän sanoi: "missä on lompakkoni?" | EWH-tak-ki-a han SAH-noy: "MIS-sa on LOM-pahk-ko-ni?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `74d51dcecd` | hän oli huolissaan. | han O-li HWO-lis-saahn. | The lost wallet: She was very worried. |  |
+| `dc10abd993` | yksi mies sanoi: "onko tämä sinun lompakkosi?" | EWK-si myes SAH-noy: "ON-ko TA-ma SI-nun LOM-pahk-ko-si?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `67fb633fed` | "on! kiitos!" sanoi Anna. | "on! KEE-tos!" SAH-noy AHN-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `ee97aac4e7` | lopulta hän oli iloinen. "Jumalan kiitos!" | LO-pul-tah han O-li I-loy-nen. "YU-mah-lahn KEE-tos!" | The lost wallet: In the end she was happy. “Thank God!” |  |
